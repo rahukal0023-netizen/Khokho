@@ -1,0 +1,6 @@
+{
+  "name": "Kho-Kho: The Chase",
+  "description": "Indian 3D-perspective Kho-Kho sports game featuring real-time chasing, Kho transfers, pole turning, AI opponents, team customization, and trilingual support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
